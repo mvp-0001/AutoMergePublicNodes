@@ -10,7 +10,7 @@ proxies:
   name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 3.36.95.111
+  server: 43.200.6.228
   skip-cert-verify: true
   sni: www.bing.com
   tls: false

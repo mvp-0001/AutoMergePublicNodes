@@ -1190,12 +1190,11 @@ proxies:
   server: 47.254.170.95
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.143.169
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -1600,7 +1599,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 台湾3|@ripaojiedian
+- name: 🇹🇼 🇨🇳 台湾 | TWN
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1667,23 +1666,29 @@ proxies:
   tls: true
   type: http
   username: 16955d72-1794-11f0-a035-f23c95b6f51d
-- name: '🇨🇳 CN_45 #1'
-  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  port: 20114
-  server: sclass-01.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
+  name: '🇩🇪 德国 | DEU #1'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 8.211.50.195
+  server: 47.254.171.1
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: 🇩🇪 德国 | DEU 3
+  network: ws
+  port: 3535
+  server: DETUN.PRIMESELL.IR
+  servername: pars.aitseller.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 83e56eb0-0876-4647-8ff2-e408cf4247e3
+  ws-opts:
+    headers:
+      Host: ttuit.aitseller.ir
+    path: /
 - client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #6'
+  name: '🇩🇪 德国 | DEU #5'
   network: xhttp
   port: 443
   server: 107.150.93.52
@@ -1746,27 +1751,19 @@ proxies:
   sni: sfu.gosthk.site
   type: anytls
   udp: true
-- name: 🇭🇰 香港 | HKG 6
-  password: 0324fbc29561
+- cipher: aes-128-gcm
+  name: '🇯🇵 日本 | JPN #1'
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
   port: 443
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-- name: '🇯🇵 日本 | JPN #1'
-  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
-  port: 20082
-  server: qlql-b.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
+  server: a.xstupid.com
+  type: ss
   udp: true
 - name: 🇯🇵 日本 | JPN 2
-  password: 5d29cdae-ed6d-4db4-abc3-2e3eaa2e958a
-  port: 443
-  server: im.frnhk.xyz
+  password: 1ed4c40e-8631-40cf-9c84-7960b41e8bd4
+  port: 57180
+  server: media.gosthk.site
   skip-cert-verify: true
-  sni: im.frnhk.xyz
+  sni: media.gosthk.site
   type: anytls
   udp: true
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -1774,20 +1771,13 @@ proxies:
   name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 3.36.95.111
+  server: 43.200.6.228
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: '🇳🇱 荷兰 | NLD #1'
-  password: hCgbUnMaoAfSgvE8IKdnGu
-  port: 24759
-  server: 77.221.132.206
-  type: ss
-  udp: true
 - client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #4'
+  name: '🇳🇱 荷兰 | NLD #2'
   network: xhttp
   port: 443
   server: 201.34.142.108
@@ -1799,29 +1789,32 @@ proxies:
     mode: auto
     path: /assets/nlrelay01/
 - alpn:
-  - h2
+  - http/1.1
   client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: media.v2.ObjectService
-  name: 🇳🇱 荷兰 | NLD 10
-  network: grpc
+  name: '🇳🇱 荷兰 | NLD #3'
+  network: ws
   port: 443
-  server: assets.mediahubcorp.uk
-  servername: assets.mediahubcorp.uk
+  server: chunk.grg.digital
+  servername: chunk.grg.digital
   tls: true
   type: vless
   udp: true
-  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
-- name: '🇸🇬 新加坡 | SGP #1'
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
+  uuid: 7796bb7f-cf58-4ca4-8495-f306454dd38e
+  ws-opts:
+    headers:
+      Host: chunk.grg.digital
+    path: /assets/chunk/ru-nl
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #1'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.255.168.244
   skip-cert-verify: true
-  sni: m.microsoft.com
-  type: trojan
-  udp: true
-- name: '🇸🇬 新加坡 | SGP #2'
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #3'
   password: Z5lvhmLqSc
   port: 48994
   server: matrix.phonicsindia.mobi
@@ -1829,77 +1822,31 @@ proxies:
   sni: m.microsoft.com
   type: trojan
   udp: true
-- client-fingerprint: edge
-  name: '🇺🇸 美国 | USA #1'
-  network: xhttp
-  port: 8443
-  server: 172.64.155.209
-  servername: sinavm2.soft10.ir
-  tls: true
+- name: '🇺🇸 美国 | USA #1'
+  network: ws
+  port: 8080
+  server: 104.18.30.133
+  tls: false
   type: vless
   udp: true
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  xhttp-opts:
-    mode: auto
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
     path: /
-    x-padding-bytes: 100-1000
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #5'
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #6'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- name: 🇺🇸 美国 | USA 7
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇳🇱 荷兰 | NLD #10'
-  network: grpc
-  port: 443
-  server: assets.mediahubcorp.uk
-  servername: assets.mediahubcorp.uk
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #3'
+  network: ws
+  port: 3535
+  server: detun.primesell.ir
+  servername: pars.aitseller.ir
   tls: true
   type: vless
-  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
+  uuid: 83e56eb0-0876-4647-8ff2-e408cf4247e3
+  ws-opts:
+    headers:
+      Host: ttuit.aitseller.ir
+    path: /
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98

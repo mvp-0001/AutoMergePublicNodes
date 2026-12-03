@@ -29,11 +29,10 @@ proxies:
   port: 443
   server: 149.22.87.241
   type: ss
-- name: '🇯🇵 日本 | JPN #1'
-  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
-  port: 20082
-  server: qlql-b.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
+- cipher: aes-128-gcm
+  name: '🇯🇵 日本 | JPN #1'
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+  port: 443
+  server: a.xstupid.com
+  type: ss
   udp: true
