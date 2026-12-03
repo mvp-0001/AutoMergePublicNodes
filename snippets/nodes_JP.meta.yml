@@ -19,6 +19,12 @@ proxies:
   port: 5555
   server: 47.245.40.193
   type: ss
+- cipher: aes-256-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  type: ss
 - cipher: aes-128-gcm
   name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
   password: shadowsocks
@@ -37,3 +43,19 @@ proxies:
   port: 443
   server: 149.22.87.241
   type: ss
+- name: '🇯🇵 日本 | JPN #1'
+  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
+  port: 20082
+  server: qlql-b.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 2
+  password: 5d29cdae-ed6d-4db4-abc3-2e3eaa2e958a
+  port: 443
+  server: im.frnhk.xyz
+  skip-cert-verify: true
+  sni: im.frnhk.xyz
+  type: anytls
+  udp: true
