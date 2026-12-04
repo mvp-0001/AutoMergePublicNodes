@@ -59,24 +59,6 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #1'
-  network: xhttp
-  port: 443
-  server: 45.67.215.59
-  servername: mama147.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
-  xhttp-opts:
-    host: mama147.baklajann.ru
-    mode: auto
-    path: /
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
