@@ -1,12 +1,4 @@
 proxies:
-- name: 🇩🇪  29@exclavevpn
-  password: 6345ee32-7b62-4584-902d-07cfe588a02e
-  port: 25232
-  server: es2b.h1cloud.club
-  skip-cert-verify: true
-  sni: 03e488t.es9.h1clayd.click
-  tls: false
-  type: hysteria2
 - name: 🇩🇪 1@exclavevpn
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
@@ -115,29 +107,8 @@ proxies:
   tls: true
   type: http
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #1'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.171.1
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 🇩🇪 德国 | DEU 3
-  network: ws
-  port: 3535
-  server: DETUN.PRIMESELL.IR
-  servername: pars.aitseller.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 83e56eb0-0876-4647-8ff2-e408cf4247e3
-  ws-opts:
-    headers:
-      Host: ttuit.aitseller.ir
-    path: /
 - client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #5'
+  name: '🇩🇪 德国 | DEU #1'
   network: xhttp
   port: 443
   server: 107.150.93.52
@@ -148,19 +119,13 @@ proxies:
   uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
   xhttp-opts:
     path: /
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #3'
-  network: ws
-  port: 3535
-  server: detun.primesell.ir
-  servername: pars.aitseller.ir
-  tls: true
-  type: vless
-  uuid: 83e56eb0-0876-4647-8ff2-e408cf4247e3
-  ws-opts:
-    headers:
-      Host: ttuit.aitseller.ir
-    path: /
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #2'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.171.1
+  type: ss
+  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
