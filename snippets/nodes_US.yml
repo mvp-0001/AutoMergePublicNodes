@@ -17,3 +17,12 @@ proxies:
   port: 2375
   server: 15.204.247.124
   type: ss
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #6'
+  network: none
+  port: 47116
+  server: 43.173.67.42
+  tls: false
+  type: vmess
+  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc

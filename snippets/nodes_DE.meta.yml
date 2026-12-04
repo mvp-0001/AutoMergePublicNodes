@@ -107,8 +107,44 @@ proxies:
   tls: true
   type: http
   udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 443
+  server: mail3.besttotaldns.com
+  servername: mail3.besttotaldns.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 18fe142e-1522-47ae-af55-bd8daf627320
+  ws-opts:
+    headers:
+      Host: mail3.besttotaldns.com
+    path: /wo9a5v3jcz
+- name: '🇩🇪 德国 | DEU #6'
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 7
+  port: 5390
+  server: 94.182.145.114
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
 - client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #1'
+  name: '🇩🇪 德国 | DEU #8'
   network: xhttp
   port: 443
   server: 107.150.93.52
@@ -120,12 +156,21 @@ proxies:
   xhttp-opts:
     path: /
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
+  name: '🇩🇪 德国 | DEU #9'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.171.1
+  server: 8.211.50.195
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #7'
+  network: tcp
+  port: 5390
+  server: 94.182.145.114
+  tls: false
+  type: vmess
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
 - name: DE_speednode_0003
   password: None
   port: 443

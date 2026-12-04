@@ -911,14 +911,16 @@ proxies:
   - http/1.1
   client-fingerprint: ios
   grpc-opts:
+    grpc-mode: gun
     grpc-service-name: rpc.v2.ObjectService
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #9'
+  name: 🇳🇱 荷兰 | NLD 10
   network: grpc
   port: 443
   server: 188.225.44.208
   servername: origin.dgmasterai.org
   tls: true
   type: vless
+  udp: true
   uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
 - name: '🏳[www.v2nodes.com] vless- #5'
   network: ws
@@ -1311,50 +1313,56 @@ proxies:
   server: 202.50.253.72
   type: ss
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #1'
+  name: '🇮🇹 意大利 | ITA #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  name: '🇮🇹 意大利 | ITA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: 意大利|@ripaojiedian
+  name: '🇮🇹 意大利 | ITA #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #4'
+  name: '🇮🇹 意大利 | ITA #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #5'
+  name: '🇮🇹 意大利 | ITA #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #6'
+  name: '🇮🇹 意大利 | ITA #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #7'
+  name: '🇮🇹 意大利 | ITA #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇮🇹IT_1|1.1MB/s
+  name: '🇮🇹 意大利 | ITA #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
@@ -1558,7 +1566,7 @@ proxies:
   server: 47.250.84.25
   type: trojan
 - client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian
+  name: 🇭🇰 香港 | HKG 4
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -1567,7 +1575,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN
+  name: 🇹🇼 🇨🇳 台湾 | TWN 2
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -1575,7 +1583,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+- name: 🇹🇼 🇨🇳 台湾 | TWN 3
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -1584,14 +1592,14 @@ proxies:
   type: anytls
   udp: true
 - cipher: aes-256-gcm
-  name: 意大利2|@ripaojiedian
+  name: '🇮🇹 意大利 | ITA #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN 4
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -1642,8 +1650,58 @@ proxies:
   tls: true
   type: http
   username: 16955d72-1794-11f0-a035-f23c95b6f51d
+- client-fingerprint: chrome
+  name: '🇨🇦 加拿大 | CAN #1'
+  network: ws
+  port: 443
+  server: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  servername: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 39fb741d-6d6f-404a-8d30-74a36bfb5fd6
+  ws-opts:
+    headers:
+      Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+    path: /vless
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 443
+  server: mail3.besttotaldns.com
+  servername: mail3.besttotaldns.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 18fe142e-1522-47ae-af55-bd8daf627320
+  ws-opts:
+    headers:
+      Host: mail3.besttotaldns.com
+    path: /wo9a5v3jcz
+- name: '🇩🇪 德国 | DEU #6'
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  udp: true
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 7
+  port: 5390
+  server: 94.182.145.114
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
 - client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #1'
+  name: '🇩🇪 德国 | DEU #8'
   network: xhttp
   port: 443
   server: 107.150.93.52
@@ -1655,12 +1713,28 @@ proxies:
   xhttp-opts:
     path: /
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
+  name: '🇩🇪 德国 | DEU #9'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.171.1
+  server: 8.211.50.195
   type: ss
   udp: true
+- client-fingerprint: firefox
+  name: '🇪🇸 西班牙 | ESP #1'
+  network: xhttp
+  port: 443
+  server: cdn-411225.poiskfilma.org
+  servername: cdn-411225.poiskfilma.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  xhttp-opts:
+    host: cdn-411225.poiskfilma.org
+    mode: packet-up
+    path: /assets-sync-7f9dbe2a/
+    sc-max-each-post-bytes: 16384
+    sc-min-posts-interval-ms: 10
 - alpn:
   - h3
   - h2
@@ -1679,220 +1753,24 @@ proxies:
     host: mama147.baklajann.ru
     mode: auto
     path: /
-- auth: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #1'
-  password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 28213b50-7ed5-11ee-add6-f23c91369f2d
-  name: '🇭🇰 香港 | HKG #2'
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: afff177b-tpneo0-tqgocx-1plv4.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #3'
-  password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
-  port: 443
-  server: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #4'
-  password: d6e1207c-f41a-11ef-9495-f23c91cfbbc9
-  port: 443
-  server: 8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 8bb68d04-6973-11ee-b518-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #5'
-  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
-  port: 443
-  server: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 1cce7df2-251c-11ee-9409-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #6'
-  password: 1cce7df2-251c-11ee-9409-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #7'
-  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-  port: 443
-  server: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #8'
-  password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #9'
-  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: ef9e35ce-tpneo0-tzxeoy-hns7.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #10'
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #11'
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 8f99107c-f091-11ee-9935-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #12'
-  password: 8f99107c-f091-11ee-9935-f23c9164ca5d
-  port: 443
-  server: 2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #13'
+  name: '🇭🇰 香港 | HKG #2'
   network: ws
-  port: 44867
+  port: 23026
   server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
   ws-opts:
     headers:
       Host: 47.244.120.197
     path: /arki
-- auth: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
-  name: '🇭🇰 香港 | HKG #14'
-  password: 6ddb6a68-d5f5-ca30-3943-cf0c9876d50c
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 40639730-e027-11ea-87ad-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #15'
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 3bd247a8-993e-11ec-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #16'
-  password: 3bd247a8-993e-11ec-a8bf-f23c91cfbbc9
-  port: 443
-  server: feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: feaef557-tpneo0-u4ai7k-z7a1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 40639730-e027-11ea-87ad-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #17'
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  port: 443
-  server: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: f7d95364-607b-11ee-93af-f23c91369f2d
-  name: '🇭🇰 香港 | HKG #18'
-  password: f7d95364-607b-11ee-93af-f23c91369f2d
-  port: 443
-  server: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #19'
-  password: d6abdbda-fe9d-11ec-bb74-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 2aaf7d84-tpneo0-tw661e-1isea.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
-  name: '🇭🇰 香港 | HKG #20'
-  password: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #21'
-  network: ws
-  port: 443
-  server: continent-urw-caribbean-respective.trycloudflare.com
-  servername: continent-urw-caribbean-respective.trycloudflare.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: continent-urw-caribbean-respective.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- auth: 367e233c-2f54-11ee-9ae1-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #22'
-  password: 367e233c-2f54-11ee-9ae1-f23c9164ca5d
-  port: 443
-  server: 3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 3ab59154-tpneo0-u093mf-1mina.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #23'
+  name: '🇭🇰 香港 | HKG #3'
   network: ws
   port: 36703
   server: 47.244.120.197
@@ -1903,43 +1781,7 @@ proxies:
   uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
   ws-opts:
     path: /arki
-- auth: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #24'
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  port: 443
-  server: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #25'
-  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  port: 443
-  server: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #26'
-  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
-  port: 443
-  server: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #27'
-  password: b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9
-  port: 443
-  server: 016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- name: 🇭🇰 香港 | HKG 28
+- name: 🇭🇰 香港 | HKG 5
   password: 8b29d12c-cba2-4024-9c2b-22852a2261ad
   port: 57180
   server: sfu.gosthk.site
@@ -1947,116 +1789,22 @@ proxies:
   sni: sfu.gosthk.site
   type: anytls
   udp: true
-- auth: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #28'
-  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
+- client-fingerprint: unsafe
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
   port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #29'
-  password: af7ddbb2-3567-11ec-bd7c-f23c913c8d2b
-  port: 443
-  server: 61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #30'
-  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
-  port: 443
-  server: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: c1785de0-212f-11ef-92aa-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #31'
-  password: c1785de0-212f-11ef-92aa-f23c9164ca5d
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #32'
-  password: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #33'
-  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
-  port: 443
-  server: 5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #34'
-  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  port: 443
-  server: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 232e1831-tpneo0-truoje-1uni.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  name: '🇭🇰 香港 | HKG #35'
-  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
-  port: 443
-  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  name: '🇭🇰 香港 | HKG #36'
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  port: 443
-  server: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  name: '🇭🇰 香港 | HKG #37'
-  password: e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9
-  port: 443
-  server: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: 6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #38'
-  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  port: 443
-  server: dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com
-  skip-cert-verify: true
-  sni: dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
-- auth: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  name: '🇭🇰 香港 | HKG #39'
-  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  port: 443
-  server: 119.236.249.180
-  skip-cert-verify: true
-  sni: 64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com
-  tls: false
-  type: hysteria2
+  server: 193.111.30.37
+  servername: jp3.yohototo.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - client-fingerprint: chrome
-  name: '🇳🇱 荷兰 | NLD #1'
+  name: '🇳🇱 荷兰 | NLD #3'
   network: xhttp
   port: 443
   server: 201.34.142.108
@@ -2069,11 +1817,52 @@ proxies:
     path: /assets/nlrelay01/
 - alpn:
   - h2
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: media.v2.ObjectService
+  name: 🇳🇱 荷兰 | NLD 4
+  network: grpc
+  port: 443
+  server: 131.123.31.161
+  servername: assets.mediahubcorp.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
+- name: '🇳🇱 荷兰 | NLD #5'
+  network: ws
+  port: 2095
+  server: render.com
+  tls: false
+  type: vless
+  udp: true
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  ws-opts:
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+    path: /
+- client-fingerprint: chrome
+  name: '🇳🇱 荷兰 | NLD #6'
+  network: ws
+  port: 443
+  server: 172.67.141.182
+  servername: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: ce440dcf-e570-4a50-af37-bf588ee8a988
+  ws-opts:
+    headers:
+      Host: 6qwoom7kdrcoan3ui4ra5dy.pages.dev
+    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- alpn:
+  - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: media.v2.ObjectService
-  name: 🇳🇱 荷兰 | NLD 2
+  name: 🇳🇱 荷兰 | NLD 9
   network: grpc
   port: 443
   server: assets.mediahubcorp.uk
@@ -2082,180 +1871,156 @@ proxies:
   type: vless
   udp: true
   uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
-- name: 🇹🇼 🇨🇳 台湾 | TWN 3
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
 - alpn:
   - h2
-  - http/1.1
   client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA
-  network: grpc
+  name: '🇵🇱 波兰 | POL #1'
+  network: xhttp
   port: 443
-  server: zzz.66-02.kdns.fr
-  servername: zzz.66-02.kdns.fr
+  server: 777.gosru.com
+  servername: 777.gosru.com
   tls: true
   type: vless
   udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 2
-  network: grpc
-  port: 443
-  server: 4.66-02.kdns.fr
-  servername: 4.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 4
-  network: grpc
-  port: 443
-  server: qq.66-02.kdns.fr
-  servername: qq.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 5
-  network: grpc
-  port: 443
-  server: aaaaaaa.66-02.kdns.fr
-  servername: aaaaaaa.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 6
-  network: grpc
-  port: 443
-  server: zzzzzzzz.66-02.kdns.fr
-  servername: zzzzzzzz.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 7
-  network: grpc
-  port: 443
-  server: z.66-02.kdns.fr
-  servername: z.66-02.kdns.fr
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #8'
+  uuid: b6198933-aa7b-4e4c-b1eb-6c48ee438481
+  xhttp-opts:
+    host: 777.gosru.com
+    mode: stream-one
+    path: /stable-in-443/
+    sc-max-each-post-bytes: 1000000
+    x-padding-bytes: 64-256
+- client-fingerprint: chrome
+  name: '🇷🇺 俄罗斯 | RUS #1'
   network: ws
-  port: 443
-  server: 3.66-02.kdns.fr
-  servername: 3.66-02.kdns.fr
+  port: 8443
+  server: 45.139.184.183
+  servername: senflarelink-node-2ott2x.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   ws-opts:
     headers:
-      Host: 3.66-02.kdns.fr
-    path: /75ORQgNr6jZIslIsSj
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 9
-  network: grpc
+      Host: senflarelink-node-2ott2x.pages.dev
+    path: /flow=
+- name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  port: 80
+  server: 188.114.99.137
+  tls: false
+  type: vless
+  udp: true
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  ws-opts:
+    headers:
+      Host: sg2.encryzon.com
+    path: /
+- name: '🇸🇬 新加坡 | SGP #3'
+  password: Z5lvhmLqSc
+  port: 48994
+  server: 173.234.15.84
+  skip-cert-verify: true
+  sni: m.microsoft.com
+  type: trojan
+  udp: true
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #4'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 0.66-02.kdns.fr
-  servername: 0.66-02.kdns.fr
+  server: 54.179.160.37
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: 🇹🇼 🇨🇳 台湾 | TWN
+  password: b80c5f19-99b6-4262-a757-ae68e2bc46af
+  port: 443
+  server: api.frnhk.xyz
+  skip-cert-verify: true
+  sni: api.frnhk.xyz
+  type: anytls
+  udp: true
+- name: '🇺🇸 美国 | USA #2'
+  network: ws
+  port: 8080
+  server: 104.18.37.228
+  tls: false
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+    path: /
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #3'
+  network: tcp
+  port: 443
+  server: 199.102.217.41
+  servername: www.microsoft.com
   tls: true
   type: vless
   udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 10
-  network: grpc
-  port: 443
-  server: q.66-02.kdns.fr
-  servername: q.66-02.kdns.fr
+  uuid: eafa9bd1-1cad-4815-9cdf-6a44b30f18d6
+  ws-opts:
+    path: /
+- client-fingerprint: firefox
+  name: '🇺🇸 美国 | USA #4'
+  network: ws
+  port: 2083
+  server: 8.47.69.6
+  servername: newwk1.f1w.de5.net
   tls: true
   type: vless
   udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-  name: 🇺🇸 美国 | USA 11
-  network: grpc
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: newwk1.f1w.de5.net
+    path: /
+- client-fingerprint: chrome
+  name: '🇻🇳 越南 | VNM #1'
+  network: ws
   port: 443
-  server: a.66-02.kdns.fr
-  servername: a.66-02.kdns.fr
+  server: xray-bzvhnc.cranl.net
+  servername: xray-bzvhnc.cranl.net
   tls: true
   type: vless
   udp: true
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
+  ws-opts:
+    headers:
+      Host: xray-bzvhnc.cranl.net
+    path: /vless
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #7'
+  network: tcp
+  port: 5390
+  server: 94.182.145.114
+  tls: false
+  type: vmess
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇳🇱 荷兰 | NLD #4'
+  network: grpc
+  port: 443
+  server: 131.123.31.161
+  servername: assets.mediahubcorp.uk
+  tls: true
+  type: vless
+  uuid: 7a23916f-217d-4121-af44-b6f0f9ee31a6
 - alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ''
-  name: '🇳🇱 荷兰 | NLD #2'
+  name: '🇳🇱 荷兰 | NLD #9'
   network: grpc
   port: 443
   server: assets.mediahubcorp.uk
@@ -2266,129 +2031,26 @@ proxies:
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: chrome
+  client-fingerprint: ios
   grpc-opts:
     grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #1'
+  name: '🇳🇱 荷兰 | NLD #10'
   network: grpc
   port: 443
-  server: zzz.66-02.kdns.fr
-  servername: zzz.66-02.kdns.fr
+  server: 188.225.44.208
+  servername: origin.dgmasterai.org
   tls: true
   type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #2'
-  network: grpc
-  port: 443
-  server: 4.66-02.kdns.fr
-  servername: 4.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #4'
-  network: grpc
-  port: 443
-  server: qq.66-02.kdns.fr
-  servername: qq.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #5'
-  network: grpc
-  port: 443
-  server: aaaaaaa.66-02.kdns.fr
-  servername: aaaaaaa.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+- alterId: 0
+  cipher: auto
   name: '🇺🇸 美国 | USA #6'
-  network: grpc
-  port: 443
-  server: zzzzzzzz.66-02.kdns.fr
-  servername: zzzzzzzz.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #7'
-  network: grpc
-  port: 443
-  server: z.66-02.kdns.fr
-  servername: z.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #9'
-  network: grpc
-  port: 443
-  server: 0.66-02.kdns.fr
-  servername: 0.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #10'
-  network: grpc
-  port: 443
-  server: q.66-02.kdns.fr
-  servername: q.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇺🇸 美国 | USA #11'
-  network: grpc
-  port: 443
-  server: a.66-02.kdns.fr
-  servername: a.66-02.kdns.fr
-  tls: true
-  type: vless
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  network: none
+  port: 47116
+  server: 43.173.67.42
+  tls: false
+  type: vmess
+  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
 - name: BE_speednode_0001
   port: 443
   server: 146.70.123.98

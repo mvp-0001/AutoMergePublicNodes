@@ -59,3 +59,17 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- client-fingerprint: chrome
+  name: '🇨🇦 加拿大 | CAN #1'
+  network: ws
+  port: 443
+  server: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  servername: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 39fb741d-6d6f-404a-8d30-74a36bfb5fd6
+  ws-opts:
+    headers:
+      Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+    path: /vless
