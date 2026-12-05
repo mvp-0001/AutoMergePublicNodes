@@ -7,8 +7,21 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
+- client-fingerprint: random
   name: 🇺🇸[www.v2nodes.com] vless-US-1...
+  network: ws
+  port: 443
+  server: 144.34.171.49
+  servername: vpn.pokertool.site
+  tls: true
+  type: vless
+  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  ws-opts:
+    headers:
+      Host: vpn.pokertool.site
+    path: /ws-70a22f9c78d4cfa9
+- client-fingerprint: chrome
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #1'
   network: tcp
   port: 443
   server: 199.102.217.41
@@ -42,62 +55,192 @@ proxies:
   port: 19999
   server: 38.128.66.32
   type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1554...
-  password: pKEW8JPByTVTLtM
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸[www.v2nodes.com] ss-US-1612...
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  port: 28960
+  server: 138.197.89.234
+  type: ss
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
   port: 443
-  server: 15.204.247.244
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1551...
-  password: kDWvXYZoTBcGkC4
-  port: 8881
-  server: 15.204.246.108
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇺🇸[www.v2nodes.com] ss-US-1544...
-  password: FoOiGlkAA9yPEGP
-  port: 7307
-  server: 15.204.246.132
-  type: ss
-- down: ''
-  fingerprint: ''
-  name: 🇺🇸US_1|3.5MB/s
-  obfs: ''
-  obfs-password: ''
-  password: 367513f0
-  port: 10696
-  server: 142.249.78.7
+  server: 143.203.81.124
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: us1.fastline0927.com
+  tls: false
   type: hysteria2
-  up: ''
-- name: 🇺🇸US_2|2.8MB/s
-  password: 16955d72-1794-11f0-a035-f23c95b6f51d
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_1|2.3MB/s
+  network: ws
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
   port: 443
-  server: 87992eef-te9j40-teq7xb-dnss.fmtdc1.sghuawei.com
+  server: 185.18.250.252
+  skip-cert-verify: false
+  sni: unnes.ac.id.r3xxe.eu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /au-mt
+- name: 🇺🇸US_2|3.2MB/s
+  password: self:x6uDCwbYrdqPUcmotDvuGXOi
+  port: 8444
+  server: vps.wannian.fun
+  servername: vps.wannian.fun
+  skip-cert-verify: false
+  sni: vps.wannian.fun
+  type: hysteria2
+  udp: true
+- name: 🇺🇸US_3|2.8MB/s
+  port: 9443
+  server: 38.95.111.226
   skip-cert-verify: true
   tls: true
   type: http
-  username: 16955d72-1794-11f0-a035-f23c95b6f51d
-- client-fingerprint: random
-  name: '🇺🇸 美国 | USA #1'
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_4|1.0MB/s
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_5|1.7MB/s
+  password: l1tlrdx52v
+  port: 62000
+  server: 66.253.2.69
+  skip-cert-verify: true
+  type: socks5
+  username: u_rb1dba2
+- name: 🇺🇸US_6|3.1MB/s
+  port: 1080
+  server: 158.173.216.195
+  skip-cert-verify: true
+  type: socks5
+- client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #3'
   network: ws
   port: 443
-  server: 144.34.171.49
-  servername: vpn.pokertool.site
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
   tls: true
   type: vless
   udp: true
-  uuid: 9e8ad642-c786-489a-b9b1-22379821fce8
+  uuid: 33ba1733-297d-4418-aa6e-be9e70054662
   ws-opts:
     headers:
-      Host: vpn.pokertool.site
-    path: /ws-70a22f9c78d4cfa9
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
+  xudp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇺🇸 美国 | USA #4'
+  name: 🇺🇸US_9|2.7MB/s
+  network: ws
+  port: 443
+  server: adheres-scruple.quick-cdn.net
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7eeeaa43-4ffd-4223-88a6-484a2be9cb95
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/68.0.3440.106 Safari/537.36
+    path: /ws
+  xudp: true
+- name: 🇺🇸US_10|3.3MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_11|1.5MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_12|1.2MB/s
+  password: z7mlwwwy0c7u
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_fced3639-zone-isp_proxy1-ip-158.46.216.71
+- name: 🇺🇸US_13|1.8MB/s
+  password: r8rv5cfp013l
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_609ff5c8-zone-isp_proxy1-ip-178.171.61.26
+- client-fingerprint: chrome
+  name: 🇺🇸US_14|1.6MB/s
+  network: ws
+  port: 8443
+  server: 104.17.177.160
+  tls: true
+  type: vless
+  udp: true
+  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+  ws-opts:
+    headers:
+      Host: edge-fef90023.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/39.0.2171.95 Safari/537.36
+    path: /fp=chrome
+  xudp: true
+- name: 🇺🇸US_15|3.1MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_16|2.5MB/s
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #2'
+  network: xhttp
+  port: 443
+  server: ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  servername: ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  xhttp-opts:
+    host: ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+    mode: auto
+    path: /dZIHpycrE61WGREiZbV
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #5'
   network: ws
   port: 443
   server: qqqqqqq.33-02.kdns.fr
@@ -110,57 +253,97 @@ proxies:
     headers:
       Host: qqqqqqq.33-02.kdns.fr
     path: /WszDPCAg5aSGUcUART0iRzqa
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #5'
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #6'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #7'
-  network: ws
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #6'
+  network: xhttp
   port: 443
-  server: US032010.westmgreen.com
-  servername: US032010.westmgreen.com
-  skip-cert-verify: true
+  server: ooooo.000-3.kdns.fr
+  servername: ooooo.000-3.kdns.fr
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 9fbdc725-5523-457c-a6f6-923073237162
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  xhttp-opts:
+    host: ooooo.000-3.kdns.fr
+    mode: auto
+    path: /1GW9HhXbMLBqRcqr4PeJdwP0bZt
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #7'
+  network: xhttp
+  port: 443
+  server: ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  servername: ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  xhttp-opts:
+    host: ssssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+    mode: auto
+    path: /wL6e7TsmFZmCYG2U
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: UCLOUD
+  name: 🇺🇸 美国 | USA 8
+  network: grpc
+  port: 2001
+  server: 69.17.3.150
+  servername: google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 140d6fc9-2c6d-41bd-a487-182b52c0184f
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  name: '🇺🇸 美国 | USA #9'
+  network: xhttp
+  port: 443
+  server: usir.vgs.net.tr
+  servername: digikala.vgs.net.tr
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+  xhttp-opts:
+    host: usir.vgs.net.tr
+    mode: auto
+    path: /requestdatasources
+    x-padding-bytes: 100-1000
+- name: '🇺🇸 美国 | USA #10'
+  network: ws
+  port: 8080
+  server: 104.18.30.133
+  tls: false
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   ws-opts:
     headers:
-      Host: US032010.westmgreen.com
-    path: /wes
+      Host: free.nadun.store
+    path: /
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇺🇸 美国 | USA #8'
+  network: grpc
+  port: 2001
+  server: 69.17.3.150
+  servername: google.com
+  tls: true
+  type: vless
+  uuid: 140d6fc9-2c6d-41bd-a487-182b52c0184f
+- name: US_speednode_0027
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

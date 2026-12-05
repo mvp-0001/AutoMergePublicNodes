@@ -66,3 +66,19 @@ proxies:
   tls: true
   type: http
   udp: true
+- client-fingerprint: chrome
+  name: 🇫🇷FR_4|3.0MB/s
+  network: ws
+  port: 443
+  server: 95.182.88.221
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
