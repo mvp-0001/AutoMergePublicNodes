@@ -74,13 +74,16 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇸🇬SG_1|1.1MB/s|R002-260618
-  port: 8443
-  server: 66.42.49.247
-  skip-cert-verify: true
-  sni: 66.42.49.247
-  sub_tag: R002-260618
+- alterId: '0'
+  cipher: auto
+  name: 🇸🇬SG_1|1.4MB/s
+  network: tcp
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
-  type: http
+  type: vmess
   udp: true
-  x-toolall-mihomo: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
